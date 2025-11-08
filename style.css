@@ -1,0 +1,409 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+ font-family: "Montserrat", sans-serif;
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+.nav-menu {
+    position: fixed;
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    padding: 20px;
+    z-index: 20;
+}
+.nav-conteinir {
+    float: right;
+    
+}
+.nav-item {
+    color: cornsilk;
+    text-decoration: none;
+    font-size: 25px;
+    display: inline-block;
+    margin-left: 20px;
+    transition: 2s;
+    
+}
+.nav-item:hover {
+    color: darkorange;
+    transform: scale(1.2);
+
+}
+.conteinir {
+    width: 100%;
+    padding: 100px 15px;
+    margin: auto;
+}
+.header {
+    height: 100vh;
+    background-image: linear-gradient(#db7e7e, #ffc997);
+   
+}
+.mein {
+       position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: max-content;
+    
+}
+.mein-title {
+    font-size: 100px;
+    color: white;
+    text-shadow: 10px 10px 0 #e06161;
+}
+.mein-link {
+    display: block;
+    width: 300px;
+    height: 80px;
+    margin: 15px auto;
+    background-color: white;
+    border-radius: 50px;
+    box-shadow: 10px 10px 0 #e06161;
+    text-decoration: none;
+    color: black;
+    line-height: 80px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+}
+.mein-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 10;
+}
+.circle {
+    position: absolute;
+    top: -100px;
+    left: -50px;
+    
+    
+}
+.circle2 {
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    animation-name: move-up-left;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    
+    
+}
+.circle3 {
+    position: absolute;
+    bottom: -30px;
+    left: -50px;
+    animation-name: move-up-left;
+    animation-duration: 8s;
+    animation-iteration-count: infinite;
+}
+.circle-bordered {
+    position: absolute;
+    bottom: -20px;
+    left: 260px;
+    animation-name: move-right-left;
+    animation-duration: 10s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+    animation-delay: 2s;
+}
+.circle-dashed-border {
+    position: absolute;
+    bottom: -250px;
+    right: -20px;
+    animation-name: rotate-animation-dashes;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+.triangle {
+    position: absolute;
+    top: 180px;
+    left: 40%;
+    animation-name: rotate-animation;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    
+}
+.octagon {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    animation-name: rotate-animation;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+.About {
+    background-color: cornsilk;
+
+}
+
+.section-title {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.section-text {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.Doing {
+    background-image: linear-gradient(7deg, #DB7E7E 18.07%, #FFC997 70%, #FFFFFF 70%);
+}
+.Doing-text {
+    background-color: white;
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 10px 10px 0 #e06161;
+    width: 45%;
+}
+
+.Doing-left {
+    display: inline-block;
+    width: 45%;
+   
+    padding: 30px;
+    vertical-align: top;
+}
+.Doing-right {
+    display: inline-block;
+    width: 45%;
+}
+.Doing-right img {
+    height: 100%;
+}
+.Servises {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 100px;
+   
+}
+
+.servis-card {
+    display: inline-block;
+    width: 25%;
+    margin: 15px 20px;
+    border: 5px solid yellow;
+    background-color: white;
+    vertical-align: top;
+    padding: 20px;
+   height: 500px;
+  
+}
+.servis-card img {
+   width: 40% ; 
+   height: 30%;
+}
+.servis-card h3 {
+    margin: 30px 0;
+}
+.Desing {
+}
+.section-text {
+}
+.Verst-text {
+}
+.Sup-text {
+}
+
+
+.advantages {
+    position: relative;
+}
+
+
+
+.advantages-title {
+    margin-bottom: 15px;
+}
+.card {
+    max-width: 800px;
+    border: 5px solid #ffc997;
+    box-shadow: 8px 8px 0 #e06161;
+    border-radius: 5px;
+    padding: 30px;
+    margin: 50px auto;
+
+}
+.card1 {
+    position: relative;
+    left: -100px;
+}
+.card2 {
+    position: relative;
+    left: 100px;
+}
+.card3 {
+    position: relative;
+    left: -80px;
+}
+.card-list {
+    list-style-type: circle;
+    margin-left: 20px;
+}
+.advantages-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.circle5 {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+.hexs { 
+    position: absolute;
+    top: 5%;
+    
+
+
+}
+
+.table-work {
+    width: 80%;
+    height: 600px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    
+
+}
+td img {
+    width: 100%;
+    border-radius: 20px;
+    
+}
+td {
+    border-radius: 20px;
+    border: 3px solid rgb(246, 220, 52);
+}
+
+@media(max-width:768px){
+    .nav-menu {
+        height: fit-content;
+        width: 100%;
+    }
+    .nav-conteinir {
+        float: none;
+    }
+    .conteinir {
+        padding: 0;
+    }
+        
+   
+    .nav-item {
+        font-size: 18px;
+        display: block;
+
+    }
+    .mein-title {
+        font-size: 40px;
+        text-align: center;
+    }
+    .mein-link {
+        width: 200px;
+        height: 60px;
+        font-size: 12px;
+        line-height: 60px;
+    }
+    .section-title {
+        font-size: 30px;
+    }
+    .section-text {
+        font-size: 16px;
+    }
+    .Doing-left {
+        display: block;
+        width: 100%;
+     }
+    .Doing-right {
+        display: block;
+        width: 100%;
+    }
+    .servis-card {
+        display: block;
+        width: 100%;
+        margin: 10px;
+     }
+     .Doing-text {
+       box-shadow: none;
+     width: 100%;
+    }
+    .card1 {
+       
+        left: 0px;
+    }
+    .card2 {
+        
+        left: 0px;
+    }
+    .card3 {
+     
+        left: 0px;
+    }
+    .card {
+        width: 100%;
+        box-shadow: none;
+    }
+    .circle5 {
+        display: none;
+    }
+    .hexs { 
+        width: 200px;
+        top: 5px;
+     }
+     .Doing-right img {
+       width: 100%;
+    }
+}
+@keyframes move-up-left {
+    0%{
+        transform: translate(0, 0);
+    }
+    50%{
+        transform: translate(40px, 80px);
+    }
+    100%{
+        transform: translate(0, 0);
+    }
+}
+@keyframes rotate-animation {
+    0%{ 
+        transform: rotate(0);
+    
+      }
+    50%{
+        transform: rotate(50deg);
+    }
+    100%{
+        transform: rotate(0);
+    }
+}
+@keyframes rotate-animation-dashes {
+    0%{
+        transform: rotate(0);
+    }
+    50%{
+        transform: rotate(100deg);
+    }
+    100%{
+        transform: rotate(0);
+    }
+}
+@keyframes move-right-left {
+    0%{
+        transform: translate(0, 0);
+    }
+    50%{
+        transform: translateX(200px);
+    }
+    100%{
+        transform: translate(0, 0);
+    }
